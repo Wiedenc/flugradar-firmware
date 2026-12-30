@@ -10,6 +10,18 @@ Gilt für alle Dateien `firmware-<Nummer>.bin` in diesem Projekt und für die An
 - Die Firmware darf für den eigenen Gebrauch verändert werden. Zur Fehlersuche bei solchen Änderungen ist auch Reverse Engineering (Zurückentwickeln) erlaubt.
 - Copyright der LGPL-Teile: Hernando Barragan, David A. Mellis, Nicholas Zambetti, Adrian McEwen, Paul Stoffregen, Ivan Grokhotkov, Hristo Gochkov, Markus Sattler, Evandro Luis Copercini, Espressif Systems und weitere.
 
+### Schriftliches Angebot nach Abschnitt 6c der LGPL 2.1
+
+Wer eine Firmware aus diesem Projekt erhalten hat, bekommt auf Anfrage alles, was nötig ist, um sie mit einem geänderten Arduino-Kern neu zu bauen:
+
+- den vollständigen Quellcode des verwendeten Arduino-Kerns
+- den übrigen Teil der Firmware als Objektcode oder Quellcode
+- die Bauanleitung dazu
+
+Das Angebot gilt für jede Version drei Jahre ab ihrer Veröffentlichung, für alle bis zum 30.12.2026 veröffentlichten Versionen bis zum 30.12.2029. Berechnet werden höchstens die Kosten der Weitergabe.
+
+Anfragen bitte als [Issue in diesem Projekt](https://github.com/Wiedenc/flugradar-firmware/issues), mit der Nummer der Version.
+
 ## Software in der Firmware
 
 | Bestandteil | Copyright | Lizenz |
